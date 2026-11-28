@@ -38,6 +38,10 @@ input {
     margin-left: 5px;
 }
 
+.education-info-preview {
+    border-bottom: 4px solid #03254e;
+}
+
 .education-div {
     display: flex;
     flex-wrap: wrap;
@@ -65,16 +69,15 @@ p {
 }
 
 .contact-info {
-    border-bottom: 2px solid #03254e;
+    border-bottom: 4px solid #03254e;
 }
 
 .education-h2 {
     color: #eb9fef;
     padding-left: 2%;
 }
-
-.education-item {
-    border-bottom: 2px solid #03254e;
+.education-item:not(:last-child) {
+    border-bottom: 2px dashed #03254e;
 }
 
 .experience-dates {
@@ -143,4 +146,26 @@ p {
     background-color: #f32828e7;
     border: 2px solid #f32828e7;
     border-radius: 10px;
+}
+
+@media (max-width: 1000px) {
+    .start-date-experience::before {
+        left: -20px;
+    }
+
+    .end-date-experience::before {
+        left: -20px;
+    }
+
+    .start-date-experience::after {
+        left: -14px;
+    }
+}
+
+.experience-info-preview {
+    border-bottom: 4px solid #03254e;
+}
+
+.experience-item:not(:last-child) {
+    border-bottom: 2px dashed #03254e;
 }
